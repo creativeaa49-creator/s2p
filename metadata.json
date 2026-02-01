@@ -1,0 +1,8 @@
+{
+  "name": "Copy of S2P STUDIO",
+  "description": "Website agensi premium untuk Studio Pengembangan Roblox profesional, menampilkan tingkatan layanan, devlog, dan UI mewah bertema gelap.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
